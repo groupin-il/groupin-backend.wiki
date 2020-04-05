@@ -101,3 +101,12 @@ To https://groupin-web-server.scm.azurewebsites.net/groupin-web-server.git
 ```
 NOTE: the pushed branch must be master. the server will ignore anything an another branch
 
+The second option for deploying is via FTP. The url for the ftp server is this:
+```url
+ftp://waws-prod-am2-301.ftp.azurewebsites.windows.net
+```
+The username is groupin-deployer like in the git option and with the same password.
+NOTE: I did not try this method and I am not sure when the deployment process happens when you deploy like that. please avoid it and contact me if you have to use it.
+
+### Enrironment variables
+For now I (Noam) change all the environment variables manually. for you to be able to change it too you need to create an Azure account (but not a subscription) Contact me after you have done this step
