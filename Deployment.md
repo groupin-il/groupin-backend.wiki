@@ -3,10 +3,10 @@
 This page gives a recipe for deploying a new version for the FE and BE. Deploying stuff to Azure requires installing software which might behave different under different OS's so don't be surprised of it doesn't works on your machine exactly as I describe it. Also, deploying requires secret keys and passwords that I did not place here on purpose. their location will be disclosed privately.
 
 ## Backend
-# Structure
+### Structure
 The Backend runs on what's called in Azure as an "App Service" which is something design for running web servers. The way it works is that you choose the programming language of your project (node.js, PHP, Python ...) and you give it a directory containing your project and they do the rest. it runs a docker with the required software and then runs the command it needs depending on the language. in node.js case it's "npm i" to deploy and "npm start" to run the server (I added "npm run migrate" to the deployment phase)
 
-# Updating
+### Updating
 There are two ways to deploy a new version to the container. my preferred one is talking to the server over git. The server's git URL is:
 ```url
 https://groupin-deployer@groupin-web-server.scm.azurewebsites.net:443/groupin-web-server.git
